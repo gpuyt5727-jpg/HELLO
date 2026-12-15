@@ -1,6 +1,6 @@
 const addBtn = document.getElementById('addBtn');
 const addInput = document.getElementById('addInput');
-const nameInput = document.getElementById('nameInput')
+const nameInput = document.getElementById('nameInput');
 const users = new Map();
 
 addBtn.addEventListener('click', (event) => {

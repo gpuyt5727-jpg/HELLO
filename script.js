@@ -1,4 +1,5 @@
 const addBtn = document.getElementById('addBtn');
+const delBtn = document.getElementById('delBtn');
 const addInput = document.getElementById('addInput');
 const nameInput = document.getElementById('nameInput');
 const userList = document.getElementById('userList');
@@ -27,6 +28,14 @@ addBtn.addEventListener('click', () => {
         renderUsers();
     }
 });
+
+delBtn.addEventListener('click', () => {
+    const isYes = confirm("本当に削除しますか？"); 
+    if (isYes) users.clear();
+    saveUsers(); 
+    renderUsers();
+    }
+);
 
 function renderUsers() {
     userList.innerHTML = '';

@@ -26,6 +26,7 @@ function renderUsers() {
     userList.innerHTML = '';
 
     for (const [key, value] of users) {
+        userList.set(key, value * 1.01);
         const li = document.createElement('li');
         li.textContent = `${key}: ${value}`; 
         userList.appendChild(li);

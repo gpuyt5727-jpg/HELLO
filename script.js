@@ -27,6 +27,12 @@ addBtn.addEventListener('click', () => {
         addInput.value = '';
         saveUsers(); 
         renderUsers();
+    }else if(addInput.value.trim() === "/-") {
+        users.delete(nameInput.value);
+        nameInput.value = '';
+        addInput.value = '';
+        saveUsers(); 
+        renderUsers();
     }
 });
 

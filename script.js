@@ -20,9 +20,9 @@ renderUsers();
 setInterval(updatePerMinute, 60 * 1000);
 
 addBtn.addEventListener('click', () => {
-    if (/^-?\d+$/.test(addInput.value)) {
-        users.set(nameInput.value, (users.get(nameInput.value) ?? 0) + Number(addInput.value));
-        if ((users.get(nameInput.value) ?? 0) <= 0) users.delete(nameInput);
+    if (/^-?\d+$/.test(addInput.value.trim())) {
+        users.set(nameInput.value, (users.get(nameInput.value) ?? 0) + Number(addInput.value.trim()));
+        if ((users.get(nameInput.value) ?? 0) <= 0) users.delete(nameInput.value);
         nameInput.value = '';
         addInput.value = '';
         saveUsers(); 
